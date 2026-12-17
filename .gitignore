@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+.env
+bench/docs/
+bench/results.json
+bench/load.json
+bench/*.json
+!bench/truth.json

@@ -1,0 +1,656 @@
+{
+  "po_routines": [
+    {
+      "name": "overs",
+      "description": "v1 sin publicar",
+      "steps": [
+        {
+          "id": "extract",
+          "type": "code",
+          "handler": "percentagesInText"
+        },
+        {
+          "id": "evidence",
+          "type": "llm",
+          "provider": "gemini",
+          "model": "gemini-3.1-flash-lite",
+          "system": "You are a LITERAL extractor. Copy text verbatim; never translate, convert or invent.",
+          "prompt": "Extract every commission row from this document:\n\n{{input.text}}",
+          "outputSchema": {
+            "type": "object",
+            "required": [
+              "rows"
+            ],
+            "properties": {
+              "rows": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "route",
+                    "commission"
+                  ],
+                  "properties": {
+                    "route": {
+                      "type": "string",
+                      "description": "Route cell, verbatim"
+                    },
+                    "commission": {
+                      "type": "string",
+                      "description": "Percentage, verbatim, e.g. \"8%\""
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "check": "allPercentagesCited",
+          "maxAttempts": 2,
+          "onIssues": "continue"
+        },
+        {
+          "id": "assemble",
+          "type": "code",
+          "handler": "assembleOver"
+        }
+      ],
+      "version": 1,
+      "createdAt": "2026-12-17T22:11:00.825Z"
+    },
+    {
+      "name": "overs",
+      "description": "Documento de incentivos → bandas de comisión",
+      "steps": [
+        {
+          "id": "extract",
+          "type": "code",
+          "handler": "percentagesInText"
+        },
+        {
+          "id": "evidence",
+          "type": "llm",
+          "provider": "gemini",
+          "model": "gemini-3.1-flash-lite",
+          "system": "You are a LITERAL extractor. Copy text verbatim; never translate, convert or invent.",
+          "prompt": "Extract every commission row from this document:\n\n{{input.text}}",
+          "outputSchema": {
+            "type": "object",
+            "required": [
+              "rows"
+            ],
+            "properties": {
+              "rows": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "route",
+                    "commission"
+                  ],
+                  "properties": {
+                    "route": {
+                      "type": "string",
+                      "description": "Route cell, verbatim"
+                    },
+                    "commission": {
+                      "type": "string",
+                      "description": "Percentage, verbatim, e.g. \"8%\""
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "check": "allPercentagesCited",
+          "maxAttempts": 2,
+          "onIssues": "continue"
+        },
+        {
+          "id": "assemble",
+          "type": "code",
+          "handler": "assembleOver"
+        }
+      ],
+      "version": 2,
+      "createdAt": "2026-12-17T22:11:00.834Z"
+    },
+    {
+      "name": "mezcla",
+      "description": "v1 sin publicar",
+      "steps": [
+        {
+          "id": "a",
+          "type": "llm",
+          "provider": "gemini",
+          "model": "m",
+          "system": "s",
+          "prompt": "{{input.q}}",
+          "outputSchema": {
+            "type": "object",
+            "required": [
+              "n"
+            ],
+            "properties": {
+              "n": {
+                "$ref": "#/$defs/n"
+              }
+            },
+            "$defs": {
+              "n": {
+                "type": "number"
+              }
+            }
+          },
+          "files": [
+            "input.doc"
+          ],
+          "options": {
+            "temperature": 0.2
+          },
+          "maxAttempts": 3
+        },
+        {
+          "id": "b",
+          "type": "llm",
+          "provider": "gemini",
+          "model": "m",
+          "system": "s",
+          "prompt": "p",
+          "outputSchema": {
+            "type": "object",
+            "required": [
+              "n"
+            ],
+            "properties": {
+              "n": {
+                "$ref": "#/$defs/n"
+              }
+            },
+            "$defs": {
+              "n": {
+                "type": "number"
+              }
+            }
+          },
+          "when": {
+            "path": "steps.a.n",
+            "not": true
+          }
+        },
+        {
+          "id": "c",
+          "type": "llm",
+          "provider": "gemini",
+          "model": "m",
+          "system": "s",
+          "prompt": "n={{steps.a.n}} b={{steps.b}} i={{issues.a}}",
+          "outputSchema": {
+            "type": "object",
+            "required": [
+              "n"
+            ],
+            "properties": {
+              "n": {
+                "$ref": "#/$defs/n"
+              }
+            },
+            "$defs": {
+              "n": {
+                "type": "number"
+              }
+            }
+          },
+          "when": {
+            "path": "steps.a.n",
+            "equals": 4
+          }
+        }
+      ],
+      "output": "steps.c.n",
+      "version": 1,
+      "createdAt": "2026-12-17T22:11:00.903Z"
+    },
+    {
+      "name": "mezcla",
+      "description": "todo lo que existía",
+      "steps": [
+        {
+          "id": "a",
+          "type": "llm",
+          "provider": "gemini",
+          "model": "m",
+          "system": "s",
+          "prompt": "{{input.q}}",
+          "outputSchema": {
+            "type": "object",
+            "required": [
+              "n"
+            ],
+            "properties": {
+              "n": {
+                "$ref": "#/$defs/n"
+              }
+            },
+            "$defs": {
+              "n": {
+                "type": "number"
+              }
+            }
+          },
+          "files": [
+            "input.doc"
+          ],
+          "options": {
+            "temperature": 0.2
+          },
+          "maxAttempts": 3
+        },
+        {
+          "id": "b",
+          "type": "llm",
+          "provider": "gemini",
+          "model": "m",
+          "system": "s",
+          "prompt": "p",
+          "outputSchema": {
+            "type": "object",
+            "required": [
+              "n"
+            ],
+            "properties": {
+              "n": {
+                "$ref": "#/$defs/n"
+              }
+            },
+            "$defs": {
+              "n": {
+                "type": "number"
+              }
+            }
+          },
+          "when": {
+            "path": "steps.a.n",
+            "not": true
+          }
+        },
+        {
+          "id": "c",
+          "type": "llm",
+          "provider": "gemini",
+          "model": "m",
+          "system": "s",
+          "prompt": "n={{steps.a.n}} b={{steps.b}} i={{issues.a}}",
+          "outputSchema": {
+            "type": "object",
+            "required": [
+              "n"
+            ],
+            "properties": {
+              "n": {
+                "$ref": "#/$defs/n"
+              }
+            },
+            "$defs": {
+              "n": {
+                "type": "number"
+              }
+            }
+          },
+          "when": {
+            "path": "steps.a.n",
+            "equals": 4
+          }
+        }
+      ],
+      "output": "steps.c.n",
+      "version": 2,
+      "createdAt": "2026-12-17T22:11:00.916Z"
+    }
+  ],
+  "po_published": [
+    {
+      "_id": "overs",
+      "version": 2
+    },
+    {
+      "_id": "mezcla",
+      "version": 2
+    }
+  ],
+  "cases": [
+    {
+      "name": "overs",
+      "answers": [
+        {
+          "rows": [
+            {
+              "route": "SCL-MAD",
+              "commission": "8%"
+            }
+          ]
+        },
+        {
+          "rows": [
+            {
+              "route": "SCL-MAD",
+              "commission": "8%"
+            },
+            {
+              "route": "SCL-LIM",
+              "commission": "5%"
+            }
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "system": "You are a LITERAL extractor. Copy text verbatim; never translate, convert or invent.",
+          "prompt": "Extract every commission row from this document:\n\nSCL-MAD 8% SCL-LIM 5%",
+          "schema": {
+            "type": "object",
+            "required": [
+              "rows"
+            ],
+            "properties": {
+              "rows": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "route",
+                    "commission"
+                  ],
+                  "properties": {
+                    "route": {
+                      "type": "string",
+                      "description": "Route cell, verbatim"
+                    },
+                    "commission": {
+                      "type": "string",
+                      "description": "Percentage, verbatim, e.g. \"8%\""
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "options": {},
+          "files": 0
+        },
+        {
+          "model": "gemini-3.1-flash-lite",
+          "system": "You are a LITERAL extractor. Copy text verbatim; never translate, convert or invent.",
+          "prompt": "Extract every commission row from this document:\n\nSCL-MAD 8% SCL-LIM 5%\n\nA previous answer had these problems:\n- Missing percentage 5%\nAnswer again in full and fix them.",
+          "schema": {
+            "type": "object",
+            "required": [
+              "rows"
+            ],
+            "properties": {
+              "rows": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "route",
+                    "commission"
+                  ],
+                  "properties": {
+                    "route": {
+                      "type": "string",
+                      "description": "Route cell, verbatim"
+                    },
+                    "commission": {
+                      "type": "string",
+                      "description": "Percentage, verbatim, e.g. \"8%\""
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "options": {},
+          "files": 0
+        }
+      ],
+      "output": {
+        "routes": [
+          {
+            "route": "SCL-MAD",
+            "commissionPct": 8
+          },
+          {
+            "route": "SCL-LIM",
+            "commissionPct": 5
+          }
+        ],
+        "review": []
+      },
+      "usage": {
+        "inputTokens": 20,
+        "outputTokens": 4
+      },
+      "steps": [
+        {
+          "id": "extract",
+          "status": "completed",
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 0,
+            "outputTokens": 0
+          },
+          "issues": [],
+          "output": [
+            "8%",
+            "5%"
+          ]
+        },
+        {
+          "id": "evidence",
+          "status": "completed",
+          "attempts": 2,
+          "usage": {
+            "inputTokens": 20,
+            "outputTokens": 4
+          },
+          "issues": [],
+          "output": {
+            "rows": [
+              {
+                "route": "SCL-MAD",
+                "commission": "8%"
+              },
+              {
+                "route": "SCL-LIM",
+                "commission": "5%"
+              }
+            ]
+          }
+        },
+        {
+          "id": "assemble",
+          "status": "completed",
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 0,
+            "outputTokens": 0
+          },
+          "issues": [],
+          "output": {
+            "routes": [
+              {
+                "route": "SCL-MAD",
+                "commissionPct": 8
+              },
+              {
+                "route": "SCL-LIM",
+                "commissionPct": 5
+              }
+            ],
+            "review": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "mezcla",
+      "answers": [
+        "{",
+        {
+          "n": "x"
+        },
+        {
+          "n": 4
+        },
+        {
+          "n": 9
+        }
+      ],
+      "requests": [
+        {
+          "model": "m",
+          "system": "s",
+          "prompt": "hola {{steps.a}}",
+          "schema": {
+            "type": "object",
+            "required": [
+              "n"
+            ],
+            "properties": {
+              "n": {
+                "$ref": "#/$defs/n"
+              }
+            },
+            "$defs": {
+              "n": {
+                "type": "number"
+              }
+            }
+          },
+          "options": {
+            "temperature": 0.2
+          },
+          "files": 1
+        },
+        {
+          "model": "m",
+          "system": "s",
+          "prompt": "hola {{steps.a}}\n\nA previous answer had these problems:\n- The answer was not valid JSON\nAnswer again in full and fix them.",
+          "schema": {
+            "type": "object",
+            "required": [
+              "n"
+            ],
+            "properties": {
+              "n": {
+                "$ref": "#/$defs/n"
+              }
+            },
+            "$defs": {
+              "n": {
+                "type": "number"
+              }
+            }
+          },
+          "options": {
+            "temperature": 0.2
+          },
+          "files": 1
+        },
+        {
+          "model": "m",
+          "system": "s",
+          "prompt": "hola {{steps.a}}\n\nA previous answer had these problems:\n- /n must be number\nAnswer again in full and fix them.",
+          "schema": {
+            "type": "object",
+            "required": [
+              "n"
+            ],
+            "properties": {
+              "n": {
+                "$ref": "#/$defs/n"
+              }
+            },
+            "$defs": {
+              "n": {
+                "type": "number"
+              }
+            }
+          },
+          "options": {
+            "temperature": 0.2
+          },
+          "files": 1
+        },
+        {
+          "model": "m",
+          "system": "s",
+          "prompt": "n=4 b=null i=[]",
+          "schema": {
+            "type": "object",
+            "required": [
+              "n"
+            ],
+            "properties": {
+              "n": {
+                "$ref": "#/$defs/n"
+              }
+            },
+            "$defs": {
+              "n": {
+                "type": "number"
+              }
+            }
+          },
+          "options": {},
+          "files": 0
+        }
+      ],
+      "output": 9,
+      "usage": {
+        "inputTokens": 40,
+        "outputTokens": 8
+      },
+      "steps": [
+        {
+          "id": "a",
+          "status": "completed",
+          "attempts": 3,
+          "usage": {
+            "inputTokens": 30,
+            "outputTokens": 6
+          },
+          "issues": [],
+          "output": {
+            "n": 4
+          }
+        },
+        {
+          "id": "b",
+          "status": "skipped",
+          "attempts": 0,
+          "usage": {
+            "inputTokens": 0,
+            "outputTokens": 0
+          },
+          "issues": [],
+          "output": null
+        },
+        {
+          "id": "c",
+          "status": "completed",
+          "attempts": 1,
+          "usage": {
+            "inputTokens": 10,
+            "outputTokens": 2
+          },
+          "issues": [],
+          "output": {
+            "n": 9
+          }
+        }
+      ]
+    }
+  ]
+}

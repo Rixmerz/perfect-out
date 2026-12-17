@@ -1,0 +1,930 @@
+{
+ "doc00": {
+  "firma": "2028-10-14",
+  "filas": [
+   {
+    "ruta": "Viña del Mar – Asunción",
+    "comision": 9,
+    "monto": 3756093,
+    "desde": "2028-10-18",
+    "hasta": "2028-09-27"
+   },
+   {
+    "ruta": "Río de Janeiro – Viña del Mar",
+    "comision": 1,
+    "monto": 7553956,
+    "desde": "2026-11-16",
+    "hasta": "2026-07-09"
+   },
+   {
+    "ruta": "Córdoba – Punta Cana",
+    "comision": 7,
+    "monto": 5720873,
+    "desde": "2026-09-18",
+    "hasta": "2027-08-05"
+   },
+   {
+    "ruta": "Santiago – Nueva York",
+    "comision": 12,
+    "monto": 6700306,
+    "desde": "2028-09-16",
+    "hasta": "2027-09-26"
+   },
+   {
+    "ruta": "Punta Cana – Río de Janeiro",
+    "comision": 3.47,
+    "monto": 8615863,
+    "desde": "2028-01-19",
+    "hasta": "2026-01-23"
+   }
+  ]
+ },
+ "doc01": {
+  "firma": "2028-04-08",
+  "filas": [
+   {
+    "ruta": "Ñuñoa – Nueva York",
+    "comision": 8.7,
+    "monto": 46993.19,
+    "desde": "2028-05-18",
+    "hasta": "2028-05-18"
+   },
+   {
+    "ruta": "Ciudad de México – Punta Cana",
+    "comision": 5.12,
+    "monto": 1026.75,
+    "desde": "2026-11-20",
+    "hasta": "2028-08-12"
+   },
+   {
+    "ruta": "Madrid – Córdoba",
+    "comision": 5.87,
+    "monto": 80814.32,
+    "desde": "2028-11-02",
+    "hasta": "2027-08-26"
+   },
+   {
+    "ruta": "Río de Janeiro – Córdoba",
+    "comision": 9.53,
+    "monto": 92203.94,
+    "desde": "2026-07-27",
+    "hasta": "2027-02-21"
+   },
+   {
+    "ruta": "Ciudad de México – Asunción",
+    "comision": 2,
+    "monto": 44994.09,
+    "desde": "2026-02-01",
+    "hasta": "2028-09-27"
+   }
+  ]
+ },
+ "doc02": {
+  "firma": "2028-11-01",
+  "filas": [
+   {
+    "ruta": "Córdoba – Concepción",
+    "comision": 4.1,
+    "monto": 2272652,
+    "desde": "2028-04-16",
+    "hasta": "2028-12-17"
+   },
+   {
+    "ruta": "Concepción – Cancún",
+    "comision": 2.5,
+    "monto": 5143900,
+    "desde": "2028-07-13",
+    "hasta": "2028-04-13"
+   },
+   {
+    "ruta": "Viña del Mar – Cancún",
+    "comision": 10.2,
+    "monto": 5939115,
+    "desde": "2026-01-17",
+    "hasta": "2027-11-10"
+   },
+   {
+    "ruta": "Iquique – Río de Janeiro",
+    "comision": 6.1,
+    "monto": 2874434,
+    "desde": "2026-10-17",
+    "hasta": "2027-10-11"
+   },
+   {
+    "ruta": "Ñuñoa – Iquique",
+    "comision": 12,
+    "monto": 2918563,
+    "desde": "2026-11-18",
+    "hasta": "2027-11-07"
+   }
+  ]
+ },
+ "doc03": {
+  "firma": "2028-06-09",
+  "filas": [
+   {
+    "ruta": "São Paulo – Concepción",
+    "comision": 10.21,
+    "monto": 8952439,
+    "desde": "2027-02-13",
+    "hasta": "2026-06-06"
+   },
+   {
+    "ruta": "Río de Janeiro – Ñuñoa",
+    "comision": 13,
+    "monto": 5475836,
+    "desde": "2028-08-15",
+    "hasta": "2028-09-26"
+   },
+   {
+    "ruta": "Viña del Mar – Nueva York",
+    "comision": 3.16,
+    "monto": 5553899,
+    "desde": "2027-09-26",
+    "hasta": "2026-06-28"
+   },
+   {
+    "ruta": "Córdoba – Madrid",
+    "comision": 11,
+    "monto": 4715543,
+    "desde": "2028-10-24",
+    "hasta": "2028-05-19"
+   },
+   {
+    "ruta": "São Paulo – Bogotá",
+    "comision": 13,
+    "monto": 1788984,
+    "desde": "2028-01-25",
+    "hasta": "2028-03-21"
+   }
+  ]
+ },
+ "doc04": {
+  "firma": "2027-09-24",
+  "filas": [
+   {
+    "ruta": "Asunción – São Paulo",
+    "comision": 1.22,
+    "monto": 6964630,
+    "desde": "2026-01-04",
+    "hasta": "2026-05-04"
+   },
+   {
+    "ruta": "Córdoba – Asunción",
+    "comision": 7.9,
+    "monto": 647716,
+    "desde": "2027-06-20",
+    "hasta": "2028-08-14"
+   },
+   {
+    "ruta": "Córdoba – Nueva York",
+    "comision": 8.34,
+    "monto": 4906957,
+    "desde": "2027-01-24",
+    "hasta": "2026-05-23"
+   },
+   {
+    "ruta": "Lima – Córdoba",
+    "comision": 9.7,
+    "monto": 5359960,
+    "desde": "2028-01-18",
+    "hasta": "2026-09-02"
+   },
+   {
+    "ruta": "Asunción – Lima",
+    "comision": 1.86,
+    "monto": 5080765,
+    "desde": "2026-07-19",
+    "hasta": "2027-07-13"
+   },
+   {
+    "ruta": "Ñuñoa – Punta Cana",
+    "comision": 7,
+    "monto": 9118804,
+    "desde": "2026-11-23",
+    "hasta": "2027-03-08"
+   },
+   {
+    "ruta": "Santiago – São Paulo",
+    "comision": 6.01,
+    "monto": 2336285,
+    "desde": "2028-10-03",
+    "hasta": "2028-01-21"
+   },
+   {
+    "ruta": "Iquique – Ciudad de México",
+    "comision": 4.5,
+    "monto": 201416,
+    "desde": "2028-04-16",
+    "hasta": "2026-11-17"
+   },
+   {
+    "ruta": "Punta Cana – Córdoba",
+    "comision": 11.44,
+    "monto": 5776126,
+    "desde": "2026-06-12",
+    "hasta": "2028-08-18"
+   },
+   {
+    "ruta": "Lima – Viña del Mar",
+    "comision": 3,
+    "monto": 5956386,
+    "desde": "2028-12-14",
+    "hasta": "2028-03-03"
+   }
+  ]
+ },
+ "doc05": {
+  "firma": "2026-11-25",
+  "filas": [
+   {
+    "ruta": "Santiago – Madrid",
+    "comision": 10.27,
+    "monto": 57305.1,
+    "desde": "2027-07-18",
+    "hasta": "2028-11-06"
+   },
+   {
+    "ruta": "Viña del Mar – Bogotá",
+    "comision": 8.92,
+    "monto": 31110.63,
+    "desde": "2028-10-22",
+    "hasta": "2026-05-10"
+   },
+   {
+    "ruta": "Lima – Asunción",
+    "comision": 3.1,
+    "monto": 63018.14,
+    "desde": "2028-11-16",
+    "hasta": "2027-09-06"
+   },
+   {
+    "ruta": "Santiago – Concepción",
+    "comision": 6,
+    "monto": 51547.21,
+    "desde": "2028-11-25",
+    "hasta": "2027-02-12"
+   },
+   {
+    "ruta": "Cancún – Madrid",
+    "comision": 3,
+    "monto": 98503.83,
+    "desde": "2027-02-28",
+    "hasta": "2026-07-09"
+   },
+   {
+    "ruta": "Lima – Iquique",
+    "comision": 2,
+    "monto": 55603.18,
+    "desde": "2026-06-22",
+    "hasta": "2028-06-03"
+   },
+   {
+    "ruta": "Concepción – Punta Cana",
+    "comision": 3.9,
+    "monto": 22681.96,
+    "desde": "2027-07-17",
+    "hasta": "2027-06-24"
+   },
+   {
+    "ruta": "Ciudad de México – Cancún",
+    "comision": 6,
+    "monto": 86554.5,
+    "desde": "2027-06-14",
+    "hasta": "2027-04-05"
+   },
+   {
+    "ruta": "São Paulo – Cancún",
+    "comision": 4.28,
+    "monto": 84133.05,
+    "desde": "2027-05-05",
+    "hasta": "2028-05-08"
+   },
+   {
+    "ruta": "São Paulo – Madrid",
+    "comision": 1.92,
+    "monto": 63355.24,
+    "desde": "2027-01-18",
+    "hasta": "2027-11-14"
+   }
+  ]
+ },
+ "doc06": {
+  "firma": "2028-01-09",
+  "filas": [
+   {
+    "ruta": "Nueva York – Asunción",
+    "comision": 11.2,
+    "monto": 2911946,
+    "desde": "2026-05-18",
+    "hasta": "2026-06-19"
+   },
+   {
+    "ruta": "Ciudad de México – Nueva York",
+    "comision": 15,
+    "monto": 2037361,
+    "desde": "2028-05-11",
+    "hasta": "2026-08-17"
+   },
+   {
+    "ruta": "Córdoba – Bogotá",
+    "comision": 9,
+    "monto": 1613776,
+    "desde": "2026-06-08",
+    "hasta": "2026-10-22"
+   },
+   {
+    "ruta": "Lima – Bogotá",
+    "comision": 6.7,
+    "monto": 9391105,
+    "desde": "2026-02-01",
+    "hasta": "2027-01-06"
+   },
+   {
+    "ruta": "Ciudad de México – Iquique",
+    "comision": 4.8,
+    "monto": 8057903,
+    "desde": "2027-08-11",
+    "hasta": "2026-11-16"
+   },
+   {
+    "ruta": "Santiago – Ñuñoa",
+    "comision": 4.71,
+    "monto": 3344204,
+    "desde": "2027-05-17",
+    "hasta": "2027-04-19"
+   },
+   {
+    "ruta": "Nueva York – Ciudad de México",
+    "comision": 8.1,
+    "monto": 8940040,
+    "desde": "2027-08-20",
+    "hasta": "2028-09-20"
+   },
+   {
+    "ruta": "Ciudad de México – Asunción",
+    "comision": 3.0,
+    "monto": 2935067,
+    "desde": "2027-09-17",
+    "hasta": "2028-02-20"
+   },
+   {
+    "ruta": "Santiago – Ñuñoa",
+    "comision": 6.6,
+    "monto": 2132075,
+    "desde": "2028-04-26",
+    "hasta": "2028-08-05"
+   },
+   {
+    "ruta": "Córdoba – Iquique",
+    "comision": 7,
+    "monto": 2560015,
+    "desde": "2028-09-23",
+    "hasta": "2028-03-05"
+   }
+  ]
+ },
+ "doc07": {
+  "firma": "2028-06-23",
+  "filas": [
+   {
+    "ruta": "Madrid – Ciudad de México",
+    "comision": 12,
+    "monto": 909976,
+    "desde": "2026-11-05",
+    "hasta": "2028-10-16"
+   },
+   {
+    "ruta": "Lima – Viña del Mar",
+    "comision": 4.69,
+    "monto": 6834903,
+    "desde": "2026-06-05",
+    "hasta": "2027-01-02"
+   },
+   {
+    "ruta": "Córdoba – Lima",
+    "comision": 8.6,
+    "monto": 5525873,
+    "desde": "2026-03-17",
+    "hasta": "2026-07-22"
+   },
+   {
+    "ruta": "Cancún – Nueva York",
+    "comision": 2.46,
+    "monto": 3578743,
+    "desde": "2027-03-18",
+    "hasta": "2028-07-15"
+   },
+   {
+    "ruta": "Cancún – São Paulo",
+    "comision": 11.3,
+    "monto": 8093375,
+    "desde": "2026-04-24",
+    "hasta": "2026-02-12"
+   },
+   {
+    "ruta": "Viña del Mar – Concepción",
+    "comision": 7.87,
+    "monto": 521735,
+    "desde": "2028-03-21",
+    "hasta": "2027-12-12"
+   },
+   {
+    "ruta": "Santiago – Ñuñoa",
+    "comision": 5.79,
+    "monto": 8200157,
+    "desde": "2026-02-26",
+    "hasta": "2028-04-12"
+   },
+   {
+    "ruta": "Punta Cana – Lima",
+    "comision": 11.2,
+    "monto": 9408492,
+    "desde": "2027-05-22",
+    "hasta": "2027-08-12"
+   },
+   {
+    "ruta": "Madrid – São Paulo",
+    "comision": 1.5,
+    "monto": 7600653,
+    "desde": "2028-02-13",
+    "hasta": "2028-08-18"
+   },
+   {
+    "ruta": "São Paulo – Río de Janeiro",
+    "comision": 6,
+    "monto": 2831510,
+    "desde": "2028-05-01",
+    "hasta": "2028-02-25"
+   }
+  ]
+ },
+ "doc08": {
+  "firma": "2026-02-08",
+  "filas": [
+   {
+    "ruta": "Ñuñoa – Asunción",
+    "comision": 10.81,
+    "monto": 4010219,
+    "desde": "2028-06-14",
+    "hasta": "2027-04-20"
+   },
+   {
+    "ruta": "Río de Janeiro – Viña del Mar",
+    "comision": 1.81,
+    "monto": 8110660,
+    "desde": "2028-01-16",
+    "hasta": "2027-12-02"
+   },
+   {
+    "ruta": "São Paulo – Ciudad de México",
+    "comision": 10.4,
+    "monto": 9746563,
+    "desde": "2026-06-20",
+    "hasta": "2028-02-19"
+   },
+   {
+    "ruta": "Cancún – Lima",
+    "comision": 2,
+    "monto": 1782651,
+    "desde": "2027-07-01",
+    "hasta": "2026-01-09"
+   },
+   {
+    "ruta": "Madrid – Río de Janeiro",
+    "comision": 6,
+    "monto": 3676699,
+    "desde": "2028-11-26",
+    "hasta": "2027-09-22"
+   },
+   {
+    "ruta": "Córdoba – Río de Janeiro",
+    "comision": 11.4,
+    "monto": 591550,
+    "desde": "2026-11-21",
+    "hasta": "2026-05-03"
+   },
+   {
+    "ruta": "Concepción – São Paulo",
+    "comision": 4,
+    "monto": 7918490,
+    "desde": "2027-02-23",
+    "hasta": "2028-11-17"
+   },
+   {
+    "ruta": "Ciudad de México – Nueva York",
+    "comision": 6.73,
+    "monto": 7795017,
+    "desde": "2026-04-02",
+    "hasta": "2027-07-18"
+   },
+   {
+    "ruta": "Río de Janeiro – Iquique",
+    "comision": 3.6,
+    "monto": 3354762,
+    "desde": "2028-06-13",
+    "hasta": "2028-11-06"
+   },
+   {
+    "ruta": "Concepción – Santiago",
+    "comision": 9.3,
+    "monto": 8680768,
+    "desde": "2026-08-28",
+    "hasta": "2028-06-06"
+   },
+   {
+    "ruta": "Viña del Mar – Concepción",
+    "comision": 2.0,
+    "monto": 8365369,
+    "desde": "2028-07-22",
+    "hasta": "2028-06-03"
+   },
+   {
+    "ruta": "Madrid – Viña del Mar",
+    "comision": 4.84,
+    "monto": 9986747,
+    "desde": "2028-10-22",
+    "hasta": "2027-12-18"
+   },
+   {
+    "ruta": "Santiago – Asunción",
+    "comision": 8.9,
+    "monto": 1638825,
+    "desde": "2026-11-16",
+    "hasta": "2028-09-22"
+   },
+   {
+    "ruta": "Viña del Mar – Bogotá",
+    "comision": 3,
+    "monto": 6850267,
+    "desde": "2027-01-15",
+    "hasta": "2026-07-21"
+   },
+   {
+    "ruta": "Río de Janeiro – Lima",
+    "comision": 1.61,
+    "monto": 1155155,
+    "desde": "2027-05-15",
+    "hasta": "2028-05-09"
+   },
+   {
+    "ruta": "Nueva York – Ñuñoa",
+    "comision": 5,
+    "monto": 9202571,
+    "desde": "2026-04-07",
+    "hasta": "2028-07-08"
+   }
+  ]
+ },
+ "doc09": {
+  "firma": "2028-05-18",
+  "filas": [
+   {
+    "ruta": "Punta Cana – Viña del Mar",
+    "comision": 11.0,
+    "monto": 97079.92,
+    "desde": "2028-05-12",
+    "hasta": "2026-03-17"
+   },
+   {
+    "ruta": "Bogotá – Córdoba",
+    "comision": 9.98,
+    "monto": 67046.25,
+    "desde": "2026-08-13",
+    "hasta": "2027-11-02"
+   },
+   {
+    "ruta": "Lima – Córdoba",
+    "comision": 6.7,
+    "monto": 29864.57,
+    "desde": "2027-04-23",
+    "hasta": "2028-09-10"
+   },
+   {
+    "ruta": "Córdoba – Nueva York",
+    "comision": 6,
+    "monto": 42185.3,
+    "desde": "2027-07-20",
+    "hasta": "2026-09-19"
+   },
+   {
+    "ruta": "Córdoba – Nueva York",
+    "comision": 12,
+    "monto": 21608.79,
+    "desde": "2027-10-13",
+    "hasta": "2026-07-17"
+   },
+   {
+    "ruta": "Córdoba – Santiago",
+    "comision": 9,
+    "monto": 39814.27,
+    "desde": "2027-10-12",
+    "hasta": "2028-11-04"
+   },
+   {
+    "ruta": "Ñuñoa – Asunción",
+    "comision": 5,
+    "monto": 76199.35,
+    "desde": "2028-03-15",
+    "hasta": "2027-02-21"
+   },
+   {
+    "ruta": "Cancún – Nueva York",
+    "comision": 6.3,
+    "monto": 18193.56,
+    "desde": "2026-06-08",
+    "hasta": "2027-08-28"
+   },
+   {
+    "ruta": "Nueva York – Punta Cana",
+    "comision": 1.55,
+    "monto": 87650.33,
+    "desde": "2026-08-16",
+    "hasta": "2027-08-12"
+   },
+   {
+    "ruta": "Viña del Mar – Santiago",
+    "comision": 2.59,
+    "monto": 71315.43,
+    "desde": "2028-04-14",
+    "hasta": "2027-03-01"
+   },
+   {
+    "ruta": "Lima – São Paulo",
+    "comision": 9.6,
+    "monto": 22720.17,
+    "desde": "2026-07-21",
+    "hasta": "2028-10-09"
+   },
+   {
+    "ruta": "Nueva York – Ciudad de México",
+    "comision": 4.4,
+    "monto": 82496.44,
+    "desde": "2028-03-17",
+    "hasta": "2027-01-18"
+   },
+   {
+    "ruta": "Madrid – Ciudad de México",
+    "comision": 3.84,
+    "monto": 20872.16,
+    "desde": "2028-10-15",
+    "hasta": "2027-09-10"
+   },
+   {
+    "ruta": "Lima – Bogotá",
+    "comision": 14,
+    "monto": 60126.29,
+    "desde": "2027-12-11",
+    "hasta": "2028-02-22"
+   },
+   {
+    "ruta": "Punta Cana – Iquique",
+    "comision": 7.7,
+    "monto": 10739.69,
+    "desde": "2027-07-25",
+    "hasta": "2027-10-11"
+   },
+   {
+    "ruta": "Punta Cana – Asunción",
+    "comision": 9.25,
+    "monto": 79254.47,
+    "desde": "2027-01-12",
+    "hasta": "2027-01-20"
+   }
+  ]
+ },
+ "doc10": {
+  "firma": "2027-03-13",
+  "filas": [
+   {
+    "ruta": "Iquique – Cancún",
+    "comision": 11.1,
+    "monto": 4327858,
+    "desde": "2026-04-07",
+    "hasta": "2026-04-06"
+   },
+   {
+    "ruta": "Córdoba – Río de Janeiro",
+    "comision": 14,
+    "monto": 9011969,
+    "desde": "2028-11-20",
+    "hasta": "2027-03-04"
+   },
+   {
+    "ruta": "Ñuñoa – Bogotá",
+    "comision": 12,
+    "monto": 9896626,
+    "desde": "2028-12-13",
+    "hasta": "2026-08-27"
+   },
+   {
+    "ruta": "Lima – Cancún",
+    "comision": 4.77,
+    "monto": 3200514,
+    "desde": "2026-07-10",
+    "hasta": "2027-11-18"
+   },
+   {
+    "ruta": "Punta Cana – Córdoba",
+    "comision": 1.29,
+    "monto": 8029334,
+    "desde": "2027-11-21",
+    "hasta": "2026-05-25"
+   },
+   {
+    "ruta": "São Paulo – Cancún",
+    "comision": 9.1,
+    "monto": 2539070,
+    "desde": "2026-06-06",
+    "hasta": "2026-02-07"
+   },
+   {
+    "ruta": "Punta Cana – Bogotá",
+    "comision": 6,
+    "monto": 6168013,
+    "desde": "2028-11-03",
+    "hasta": "2028-04-07"
+   },
+   {
+    "ruta": "Madrid – Bogotá",
+    "comision": 2.2,
+    "monto": 1237384,
+    "desde": "2028-04-15",
+    "hasta": "2026-03-05"
+   },
+   {
+    "ruta": "Madrid – Iquique",
+    "comision": 4.99,
+    "monto": 6102628,
+    "desde": "2026-04-25",
+    "hasta": "2027-08-03"
+   },
+   {
+    "ruta": "Lima – Punta Cana",
+    "comision": 6.64,
+    "monto": 3807215,
+    "desde": "2028-05-16",
+    "hasta": "2027-03-09"
+   },
+   {
+    "ruta": "Punta Cana – Río de Janeiro",
+    "comision": 13,
+    "monto": 5159483,
+    "desde": "2026-05-22",
+    "hasta": "2026-08-11"
+   },
+   {
+    "ruta": "Lima – Concepción",
+    "comision": 12,
+    "monto": 4893648,
+    "desde": "2027-02-07",
+    "hasta": "2028-01-01"
+   },
+   {
+    "ruta": "Cancún – Santiago",
+    "comision": 10.17,
+    "monto": 8748236,
+    "desde": "2027-11-11",
+    "hasta": "2026-06-27"
+   },
+   {
+    "ruta": "Ciudad de México – Córdoba",
+    "comision": 1.22,
+    "monto": 3396520,
+    "desde": "2028-05-18",
+    "hasta": "2027-09-28"
+   },
+   {
+    "ruta": "Santiago – Cancún",
+    "comision": 1.6,
+    "monto": 672984,
+    "desde": "2027-03-28",
+    "hasta": "2027-02-23"
+   },
+   {
+    "ruta": "Viña del Mar – São Paulo",
+    "comision": 2,
+    "monto": 4678484,
+    "desde": "2026-08-22",
+    "hasta": "2026-01-24"
+   }
+  ]
+ },
+ "doc11": {
+  "firma": "2027-10-15",
+  "filas": [
+   {
+    "ruta": "Asunción – São Paulo",
+    "comision": 5.45,
+    "monto": 9341467,
+    "desde": "2027-04-03",
+    "hasta": "2027-06-28"
+   },
+   {
+    "ruta": "Ciudad de México – São Paulo",
+    "comision": 8.9,
+    "monto": 5558118,
+    "desde": "2028-02-28",
+    "hasta": "2028-05-06"
+   },
+   {
+    "ruta": "Río de Janeiro – Concepción",
+    "comision": 8.8,
+    "monto": 6825797,
+    "desde": "2027-08-02",
+    "hasta": "2028-05-23"
+   },
+   {
+    "ruta": "Bogotá – São Paulo",
+    "comision": 6.1,
+    "monto": 1139219,
+    "desde": "2027-09-17",
+    "hasta": "2028-06-14"
+   },
+   {
+    "ruta": "Viña del Mar – Córdoba",
+    "comision": 8.8,
+    "monto": 2182753,
+    "desde": "2026-06-26",
+    "hasta": "2026-05-20"
+   },
+   {
+    "ruta": "Santiago – Iquique",
+    "comision": 10.97,
+    "monto": 8080954,
+    "desde": "2027-08-17",
+    "hasta": "2028-03-09"
+   },
+   {
+    "ruta": "Punta Cana – Santiago",
+    "comision": 4.99,
+    "monto": 6785861,
+    "desde": "2028-12-01",
+    "hasta": "2026-01-01"
+   },
+   {
+    "ruta": "Iquique – Ciudad de México",
+    "comision": 3,
+    "monto": 9964853,
+    "desde": "2026-08-25",
+    "hasta": "2026-10-05"
+   },
+   {
+    "ruta": "Cancún – Viña del Mar",
+    "comision": 1,
+    "monto": 5240845,
+    "desde": "2028-09-16",
+    "hasta": "2028-09-23"
+   },
+   {
+    "ruta": "Nueva York – Córdoba",
+    "comision": 10.32,
+    "monto": 6732761,
+    "desde": "2026-06-03",
+    "hasta": "2026-03-01"
+   },
+   {
+    "ruta": "Ñuñoa – Santiago",
+    "comision": 1,
+    "monto": 67808,
+    "desde": "2026-05-06",
+    "hasta": "2026-08-03"
+   },
+   {
+    "ruta": "Ciudad de México – Bogotá",
+    "comision": 3.0,
+    "monto": 4117267,
+    "desde": "2026-02-05",
+    "hasta": "2027-01-17"
+   },
+   {
+    "ruta": "São Paulo – Punta Cana",
+    "comision": 10,
+    "monto": 5700567,
+    "desde": "2027-10-24",
+    "hasta": "2028-12-20"
+   },
+   {
+    "ruta": "Cancún – Lima",
+    "comision": 14,
+    "monto": 3309140,
+    "desde": "2027-01-27",
+    "hasta": "2027-11-28"
+   },
+   {
+    "ruta": "Nueva York – Bogotá",
+    "comision": 2.3,
+    "monto": 9982014,
+    "desde": "2028-02-10",
+    "hasta": "2026-11-13"
+   },
+   {
+    "ruta": "Iquique – Asunción",
+    "comision": 6.77,
+    "monto": 6641480,
+    "desde": "2026-06-04",
+    "hasta": "2027-07-26"
+   }
+  ]
+ }
+}
