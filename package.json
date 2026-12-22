@@ -1,8 +1,12 @@
 {
   "name": "perfect-out",
   "version": "0.1.0",
-  "private": true,
   "description": "Motor de rutinas LLM por pasos, definidas en MongoDB",
+  "license": "MIT OR Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rixmerz/perfect-out.git"
+  },
   "type": "module",
   "engines": {
     "node": ">=22"
@@ -14,12 +18,15 @@
     }
   },
   "files": [
-    "dist"
+    "dist",
+    "LICENSE-MIT",
+    "LICENSE-APACHE"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "prepublishOnly": "pnpm build"
   },
   "dependencies": {
     "ajv": "^8.20.0",
