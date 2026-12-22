@@ -10,8 +10,8 @@ pnpm add perfect-out
 pnpm add lightocr   # solo para verificar datos contra el documento
 ```
 
-Node.js 22 o superior (22.12 con `lightocr`). Probado con MongoDB 8.2. Todavía no está publicado en npm: por ahora se usa
-desde esta carpeta (`pnpm build` genera `dist/`).
+Node.js 22 o superior (22.12 con `lightocr`). Probado con MongoDB 8.2. Para trabajar en el repositorio,
+`pnpm build` genera `dist/`.
 
 ## Uso
 
@@ -91,7 +91,7 @@ caída o HTTP 429 y 5xx que hace el proveedor no cuentan como llamadas.
 ## Verificar contra el documento
 
 Un paso `llm` puede pedir que sus datos se busquen en el documento, leído con
-[`lightocr`](../lightocr). Se define en la rutina, así que se cambia desde Mongo:
+[`lightocr`](https://github.com/Rixmerz/lightocr). Se define en la rutina, así que se cambia desde Mongo:
 
 ```ts
 const engine = await createEngine({ db, providers, reader: createReader() });
@@ -185,3 +185,7 @@ Para repetir las mediciones: `python3 bench/gen.py`, `GEMINI_API_KEY=… node be
 `MONGOMS_SYSTEM_BINARY=$(which mongod) pnpm test`.
 
 Ejemplo completo: `examples/overs.ts`.
+
+## License
+
+MIT or Apache-2.0, at your option. See `LICENSE-MIT` and `LICENSE-APACHE`.
